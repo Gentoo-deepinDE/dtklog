@@ -1,11 +1,10 @@
 # dtklog
 
-Ubuntu 26.04 source and binary packages for the
-[ubuntu-deepinde](https://github.com/Gentoo-deepinDE/ubuntu-dde) APT
-repository.
+Shared build-ready source snapshot for the Deepin Desktop Environment.
 
-- Upstream chain: Deepin official → Fedora DDE Remix → Gentoo dde-overlay →
-  this packaging.
-- The `debian/` directory is the Ubuntu packaging.
-- Binary packages and the source tarball are attached to the `26.04`
-  release.
+Distribution-neutral:
+
+- Gentoo packaging: https://github.com/Gentoo-deepinDE/dde-overlay
+- Ubuntu packaging: https://github.com/Gentoo-deepinDE/ubuntu-dde
+- Patches and version decisions are maintained in `dde-overlay` and merged
+  into this snapshot when needed.
